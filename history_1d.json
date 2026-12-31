@@ -1431572,5 +1431572,190 @@
                 "reason": "Unanimous Consensus: Full Short"
             }
         ]
+    },
+    {
+        "timestamp": "2026-12-31 14:40:53",
+        "signals": [
+            {
+                "ticker": "VIXINV",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 2,
+                "long_votes": 2,
+                "short_votes": 0,
+                "net_score": 2,
+                "final_action": "EXECUTE_LONG",
+                "reason": "Unanimous Consensus: Full Long"
+            },
+            {
+                "ticker": "FRED:CPIFABSL",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 1,
+                "short_votes": 0,
+                "net_score": 1,
+                "final_action": "EXECUTE_LONG",
+                "reason": "Unanimous Consensus: Full Long"
+            },
+            {
+                "ticker": "FRED:CPIAPPSL",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 2,
+                "long_votes": 1,
+                "short_votes": 0,
+                "net_score": 1,
+                "final_action": "VETO",
+                "reason": "Wave Function Divergence (Net Score +1), Defensive Mode"
+            },
+            {
+                "ticker": "FRED:WTREGEN",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 1,
+                "short_votes": 0,
+                "net_score": 1,
+                "final_action": "EXECUTE_LONG",
+                "reason": "Unanimous Consensus: Full Long"
+            },
+            {
+                "ticker": "FRED:CPIOGSSL",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 2,
+                "long_votes": 1,
+                "short_votes": 0,
+                "net_score": 1,
+                "final_action": "VETO",
+                "reason": "Wave Function Divergence (Net Score +1), Defensive Mode"
+            },
+            {
+                "ticker": "FRED:CPITRNSL",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 2,
+                "long_votes": 1,
+                "short_votes": 0,
+                "net_score": 1,
+                "final_action": "VETO",
+                "reason": "Wave Function Divergence (Net Score +1), Defensive Mode"
+            },
+            {
+                "ticker": "FRED:RPONTSYD",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 6,
+                "long_votes": 0,
+                "short_votes": 0,
+                "net_score": 0,
+                "final_action": "VETO",
+                "reason": "Wave Function Divergence (Net Score 0), Defensive Mode"
+            },
+            {
+                "ticker": "FRED:OBFR-FRED:EFFR",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 6,
+                "long_votes": 0,
+                "short_votes": 0,
+                "net_score": 0,
+                "final_action": "VETO",
+                "reason": "Wave Function Divergence (Net Score 0), Defensive Mode"
+            },
+            {
+                "ticker": "FRED:CUSR0000SAH1",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 0,
+                "short_votes": 0,
+                "net_score": 0,
+                "final_action": "VETO",
+                "reason": "Wave Function Divergence (Net Score 0), Defensive Mode"
+            },
+            {
+                "ticker": "CLOI",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 0,
+                "short_votes": 1,
+                "net_score": -1,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "LNG",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 0,
+                "short_votes": 1,
+                "net_score": -1,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "AVGO",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 0,
+                "short_votes": 1,
+                "net_score": -1,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "ZS",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 0,
+                "short_votes": 1,
+                "net_score": -1,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "FRED:T10YIE",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 0,
+                "short_votes": 1,
+                "net_score": -1,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "IAK",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 1,
+                "long_votes": 0,
+                "short_votes": 1,
+                "net_score": -1,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "FRED:FRGSHPUSM649NCIS",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 2,
+                "long_votes": 0,
+                "short_votes": 2,
+                "net_score": -2,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "FRED:CPIAUCSL",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 3,
+                "long_votes": 0,
+                "short_votes": 3,
+                "net_score": -3,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            },
+            {
+                "ticker": "FRED:CPIEDUSL",
+                "timestamp": "2026-12-31 14:40:53",
+                "total_runs": 3,
+                "long_votes": 0,
+                "short_votes": 3,
+                "net_score": -3,
+                "final_action": "EXECUTE_SHORT",
+                "reason": "Unanimous Consensus: Full Short"
+            }
+        ]
     }
 ]
